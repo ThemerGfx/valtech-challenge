@@ -1,0 +1,16 @@
+.footer {
+  width: 100%;
+  margin: 0;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  padding: 80px var(--container-px);
+  text-align: center;
+}
+
+.tagline {
+  font-size: 0.6875rem;
+  letter-spacing: 0;
+  text-transform: none;
+  opacity: 0.78;
+}
+

@@ -1,0 +1,98 @@
+.card {
+  background-color: #d8d6d0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  transition: background-color 0.25s ease;
+}
+
+.card:hover,
+.card:focus-within {
+  background-color: #d5d2cb;
+}
+
+.imageWrapper {
+  background-color: #cfccc6;
+  flex: 1;
+  min-height: 160px;
+  transition: background-color 0.25s ease;
+}
+
+.card:hover .imageWrapper,
+.card:focus-within .imageWrapper {
+  background-color: #c9c5be;
+}
+
+.content {
+  padding: 14px 18px 18px;
+}
+
+.country {
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #303030;
+  margin-bottom: 2px;
+}
+
+.city {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-dark);
+  line-height: 1.15;
+}
+
+.hoverContent {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.35s ease, opacity 0.3s ease, margin 0.3s ease;
+}
+
+.card:hover .hoverContent,
+.card:focus-within .hoverContent {
+  max-height: 240px;
+  opacity: 1;
+  margin-top: 12px;
+}
+
+.description {
+  font-size: 0.6875rem;
+  color: var(--color-gray-dark);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.exploreBtn {
+  display: inline-block;
+  border: 1px solid var(--color-dark);
+  background-color: var(--color-white);
+  color: var(--color-dark);
+  padding: 8px 18px;
+  font-size: 0.625rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-align: center;
+  width: fit-content;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.exploreBtn:hover,
+.exploreBtn:focus-visible {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+}
+
+.exploreBtn:focus-visible {
+  outline: 2px solid var(--color-dark);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .imageWrapper {
+    min-height: 190px;
+  }
+}

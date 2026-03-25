@@ -1,0 +1,10 @@
+.page {
+  width: 100%;
+  padding: 34px var(--container-px) 96px;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 20px var(--container-px) 64px;
+  }
+}

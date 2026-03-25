@@ -1,0 +1,93 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Brand colours */
+  --color-dark: #171717;
+  --color-gray-dark: #4c4d49;
+  --color-gray-medium: #8c8c8c;
+  --color-gray-light: #c4c4c4;
+  --color-gray-placeholder: #c8c7c2;
+  --color-line: #b9b7b0;
+  --color-cream: #f3f2ef;
+  --color-white: #ffffff;
+
+  /* Spacing scale */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-60: 60px;
+  --space-80: 80px;
+  --space-120: 120px;
+
+  /* Layout */
+  --max-width: 1040px;
+  --container-px: clamp(24px, 5vw, 72px);
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-white);
+  color: var(--color-dark);
+  font-family: var(--font-body), Georgia, serif;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+.display-font {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Global accessibility focus ring */
+:focus-visible {
+  outline: 2px solid var(--color-dark);
+  outline-offset: 3px;
+  border-radius: 2px;
+}

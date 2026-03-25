@@ -1,0 +1,50 @@
+.header {
+  width: 100%;
+  padding-top: 6px;
+}
+
+.inner {
+  width: 50%;
+  min-width: 320px;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--container-px);
+  height: 42px;
+  background-color: #8e8c87;
+}
+
+.logo {
+  color: var(--color-white);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: opacity 0.2s ease;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.logo:focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.star {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding-top: 0;
+  }
+
+  .inner {
+    width: 100%;
+  }
+}
